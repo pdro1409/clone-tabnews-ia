@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 480px;
+  margin: 48px auto;
+  padding: 0 16px;
+  color: #1f2328;
+  background: #ffffff;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 0;
+  border-bottom: 1px solid #d0d7de;
+  font-size: 1.125rem;
+}
